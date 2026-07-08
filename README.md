@@ -2,7 +2,7 @@
 
 Welcome to my technical portfolio. This repository contains high-performance, production-ready solutions to complex software engineering, algorithmic, and system architecture challenges. 
 
-As a Lead Software Engineer from Sri Lanka with a strong focus on Data Science and Cloud Architecture, I use this space to demonstrate clean code, optimal data structures, and scalable problem-solving.
+As a Lead Software Engineer from Sweden with a strong focus on Data Science and Cloud Architecture, I use this space to demonstrate clean code, optimal data structures, and scalable problem-solving.
 
 ## 📂 Repository Structure
 
